@@ -1,0 +1,32 @@
+Package: com.vif.tool
+Name: vFake
+Description: vFake - By: im Vink.
+Maintainer: Quang Vinh
+Author: Quang Vinh
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, firmware (>= 15.0), coreutils, findutils, grep, sed, tar, ldid, gawk | mawk
+Architecture: iphoneos-arm64
+Version: 5.1.44
+Installed-Size: 48388
+Filename: vFake_5.1.44_iphoneos-arm64.deb
+Size: 12863850
+MD5sum: dc978f891bf6f4fa0e70e4becbac4042
+SHA1: bbe3541746145d44705aa6eeefa578f474d8985d
+SHA256: fd7ea05676c086608a1e127bdde95daeb8bc85912d088a115ffaf85d3d686a60
+
+Package: com.vif.tool
+Name: vFake
+Description: vFake - By: im Vink.
+Maintainer: Quang Vinh
+Author: Quang Vinh
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, firmware (>= 15.0), coreutils, findutils, grep, sed, tar, ldid, gawk | mawk
+Architecture: iphoneos-arm64e
+Version: 5.1.44
+Installed-Size: 48388
+Filename: vFake_5.1.44_iphoneos-arm64e.deb
+Size: 12863854
+MD5sum: c772c8b543ce077f1aac7e148ea4393e
+SHA1: 880ae659bcc6780f31d43f95387626c94c265663
+SHA256: b7b1776e84e69ece6b98a161ad409a50276a75acd8cce88a6af699a3dc500c8d
+
