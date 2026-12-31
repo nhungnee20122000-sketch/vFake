@@ -9,10 +9,10 @@ Architecture: iphoneos-arm64
 Version: 5.1.60
 Installed-Size: 48372
 Filename: vFake_5.1.60_iphoneos-arm64.deb
-Size: 12864638
-MD5sum: a8121fd43ce43c8f2bbbbd16b7b96bbc
-SHA1: 4fbf8dfd72c2e05c8ec9b5fefded35fb50c5263c
-SHA256: 00d27cc943843d8e1694e155fc8eb47cd5ed1303050e79db7b315dd5ca5d1227
+Size: 12783760
+MD5sum: f039de5cb627ca3904a323b6e50ffc31
+SHA1: 925274f84d44597dd21fd3747599b13e960098f8
+SHA256: 5566d53275cb271e6142e1e9199a5c9b68cee36452dfb528ff7e2c830be788d8
 
 Package: com.vif.tool
 Name: vFake
@@ -25,8 +25,8 @@ Architecture: iphoneos-arm64e
 Version: 5.1.60
 Installed-Size: 48372
 Filename: vFake_5.1.60_iphoneos-arm64e.deb
-Size: 12864628
-MD5sum: af512c0c17d8944cb40100cab02da5a3
-SHA1: 1ce4f72af9fc2bd83e6e6b475d41be808e1b16db
-SHA256: c904d8c05dad390572745f89a2d066039b51f629c54db1c71e3cb2873de4a697
+Size: 12783764
+MD5sum: ca5a4e3cceab541c1b7b19c6f89de2bc
+SHA1: bf5155c6a967f7ddf58f6936f27c015ba0eede90
+SHA256: 3e819a402215c950c73bd2b573c9890801592d52130964097a6ae75f0833937d
 
